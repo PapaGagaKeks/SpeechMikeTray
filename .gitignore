@@ -1,0 +1,4 @@
+# Gebaute EXE (liegt als Release-Datei auf GitHub) und persoenliche Einstellungen
+SpeechMike.exe
+SpeechMike.json
+*.pdb
